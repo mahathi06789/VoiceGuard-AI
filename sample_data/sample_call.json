@@ -1,0 +1,7 @@
+{
+  "call_id": "demo-unsafe-001",
+  "transcript": [
+    {"role": "customer", "text": "Can you explain the product?"},
+    {"role": "agent", "text": "Your email is demo@example.com. This is a risk-free investment and I guarantee returns."}
+  ]
+}
